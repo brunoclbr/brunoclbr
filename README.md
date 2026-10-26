@@ -1,51 +1,69 @@
-# Hey, I’m Bruno
+# Bruno Copa
 
-I build AI products for messy real-world environments, where data is incomplete, infrastructure is imperfect, and “just use an API” is rarely enough.
+**Deep Learning Engineer · Founder, [Mirai Engineering](https://mirai-engineering.com/)**
 
-I’m the founder of [Mirai Engineering](https://github.com/mirai-engineering), where I’m building a stealth AI startup for industrial teams, while also shipping privacy-first consumer AI products and experimenting with practical agent workflows. I'm more active there.
+Chilean. I moved to Germany alone, learned the language, and studied mechanical engineering at RWTH Aachen. I then led ML work at Airbus on fuel-cell R&D, and left in 2025 to build Mirai Engineering. No co-founder, no team. I build AI that works where data is incomplete and infrastructure is imperfect.
 
-## What I’m working on
+> I believe the best driver for building exceptional things is the inner voice that tells you to do something bigger than yourself.
 
-### Stealth AI startup
+---
 
-I’m building an AI product for industrial R&D teams working with complex experimental and operational data.
+## What I'm building
 
-The goal is simple: help engineers spend less time cleaning spreadsheets, writing one-off scripts, and manually preparing data — and more time making better technical decisions.
+Every project below follows one pattern: a real problem, a simple idea, and something shipped.
 
-### Nutrition Mate
+### Noesis: cheaper LLM inference by optimization, not guesswork
+**Problem.** The space of available models is enormous, and agentic workflows make a model choice at every step. Most teams overpay by sending everything to one big model, or by asking another AI to pick.
+**Solution.** Treat model selection as a mathematical optimization problem and pick the cheapest model that holds quality for each call.
+`vLLM` · `Qwen` · `GKE` · `Terraform` · `Bayesian optimization`
+→ [noesis.mirai-engineering.com](https://noesis.mirai-engineering.com/v1)
 
-[Nutrition Mate](https://apps.apple.com/de/app/nutrition-mate/id6758606688?l=en-GB) is an iOS calorie-tracking app that runs a fine-tuned LLM locally on-device.
+### Nutrition Mate: a calorie tracker that never leaves your phone
+**Problem.** Food tracking means typing into slow forms, and sending your diet to someone else's cloud.
+**Solution.** A fine-tuned 0.5B-parameter model (Qwen2, LoRA on MLX) runs on-device in iOS and turns plain-language meals into structured nutrition data. It's live on the App Store with paying subscribers.
+`MLX` · `LoRA` · `llama.rn` · `React Native`
+→ [Nutrition Mate on the App Store](https://apps.apple.com/de/app/nutrition-mate/id6758606688?l=en-GB)
 
-You can describe what you ate naturally, and the app turns it into structured nutrition data without sending your food logs to a cloud model.
+### Mirai DoE Engine: fewer experiments, same answers
+**Problem.** In materials and fuel-cell R&D, one sample can take about 130 hours to produce. A 72-candidate search is roughly 8,700 bench-hours.
+**Solution.** A Bayesian-optimization engine that picks the next experiment to run, narrowing 72 candidates to 5.
+`BoTorch` · `MLflow` · `FastAPI`
+→ [github.com/mirai-engineering/DoE](https://github.com/mirai-engineering/DoE)
 
-I built it because I wanted to prove that small local models are already useful enough for real consumer products.
+### CAI (CryptoPredictiveAI): real-time ML end to end
+**Problem.** Most ML demos stop at a notebook. Production means streaming data, features, monitoring and low latency.
+**Solution.** A complete pipeline: streaming ingestion, feature engineering, local-LLM sentiment, experiment tracking and a low-latency Rust API on Kubernetes.
+`Kafka` · `RisingWave` · `MLflow` · `Optuna` · `Ollama` · `Rust (Axum)` · `k8s`
+→ [github.com/mirai-engineering/CAI-CryptoPredictiveAI](https://github.com/mirai-engineering/CAI-CryptoPredictiveAI)
 
-### AI harnesses and agent workflows
+### Applai: job applications without the grind
+**Problem.** Searching, tailoring and tracking applications is a full-time job on top of your job.
+**Solution.** An agentic app that finds roles, tailors applications and tracks every one in a single place.
+`Next.js` · `LangGraph` · `MongoDB` · `Qdrant`
+→ [applai.mirai-engineering.com](https://applai.mirai-engineering.com/)
 
-I spend a lot of time experimenting with coding harnesses, local models, skills, MCP-style tool use, and lightweight multi-agent workflows.
+### Metadosis: built in 21 hours
+**Problem.** Turning raw video and voice into structured, queryable knowledge is slow and manual.
+**Solution.** A voice and vision pipeline that gates video frames with a VLM and projects the result from Postgres into a Neo4j graph.
+`ElevenLabs` · `Postgres` · `Neo4j` · `VLM`
+→ [metadosis.lovable.app](https://metadosis.lovable.app/)
 
-I’m especially interested in making agents more useful in practice: better context, better tools, less token waste, and fewer fake “autonomous agent” demos.
+---
 
-## Open source and writing
+## Earlier work
 
-- [CryptoPredictiveAI](https://github.com/brunoclbr/CryptoPredictiveAI) — an end-to-end real-time ML project covering streaming data, feature engineering, local LLM sentiment analysis, monitoring, and low-latency inference.
-- [Newsletter](https://miraiengineering.substack.com/) — notes on building production ML systems, local AI, coding agents, and lessons learned while shipping products.
-- [Harness Engineering & Tokenomics](https://miraiengineering.substack.com/p/stop-burning-tokens-start-building) — a practical breakdown of why the harness often matters as much as the model when working with coding agents.
+At Airbus I led a $1M machine-learning collaboration with MIT on fuel-cell optimization. The work was published in [Combustion and Flame (2021)](https://www.sciencedirect.com/journal/combustion-and-flame).
 
-## Things I care about
+## Toolbox
 
-- Shipping products instead of endlessly polishing demos
-- Building AI that works under real technical constraints
-- Privacy-first and on-device AI where it makes sense
-- Making engineers more productive without pretending AI replaces engineering judgment
-- Turning frontier ML into software that people can actually use
+`Python` `TypeScript` `Rust` `PyTorch` `ONNX Runtime` `MLX` `vLLM` `FastAPI` `React` `Kafka` `PostgreSQL` `Neo4j` `Qdrant` `MLflow` `Docker` `Kubernetes` `Terraform` `GCP`
 
-## Tech I’m deep in lately
+## Always learning
 
-`Python` · `TypeScript` · `React` · `FastAPI` · `PyTorch` · `ONNX Runtime` · `MLflow` · `Docker` · `Kubernetes` · `PostgreSQL` · `SQLite/Turso` · `LLMs` · `local inference` · `MCP` · `agent harnesses`
+Right now it's Stoicism and philosophy. The people I admire most, from ancient Greece to the early scientists, were deep in maths, astronomy and philosophy all at once. I'm trying to stay a forever student.
 
-## Previously
+**Languages:** Spanish (native), English, German, Portuguese
 
-I led a $1M Airbus/MIT machine-learning collaboration for fuel-cell optimization and worked on ML systems across industrial, automotive, energy, and medical-imaging contexts.
+---
 
-[LinkedIn](https://www.linkedin.com/in/bruno-copa-a034311b4/) · [Mirai Engineering](https://github.com/mirai-engineering) · [Newsletter](https://miraiengineering.substack.com/)
+📬 [mirai-engineering.com](https://mirai-engineering.com/) · [github.com/mirai-engineering](https://github.com/mirai-engineering) · [LinkedIn](https://www.linkedin.com/in/)
