@@ -16,7 +16,7 @@ Every project below follows one pattern: a real problem, a simple idea, and some
 **Problem.** The space of available models is enormous, and agentic workflows make a model choice at every step. Most teams overpay by sending everything to one big model, or by asking another AI to pick.
 **Solution.** Treat model selection as a mathematical optimization problem and pick the cheapest model that holds quality for each call.
 `vLLM` · `Qwen` · `GKE` · `Terraform` · `Bayesian optimization`
-→ [noesis.mirai-engineering.com](https://join.noesisapp.io)
+→ [join.noesisapp.io](https://join.noesisapp.io)
 
 ### Nutrition Mate: a calorie tracker that never leaves your phone
 **Problem.** Food tracking means typing into slow forms, and sending your diet to someone else's cloud.
